@@ -1,6 +1,6 @@
 {
  "paper_trading": true,
- "updated": 1795942382,
+ "updated": 1795989420,
  "last_run": 1795942364,
  "runs": 24,
  "start_bankroll": 100000.0,
@@ -23,8 +23,8 @@
   {
    "name": "event_arb",
    "description": "Mutually-exclusive outcome sets: NO baskets when YES bids sum > $1, YES baskets when exhaustive asks sum < $1.",
-   "weight": 0.1364,
-   "sleeve": 12856.39,
+   "weight": 0.1806,
+   "sleeve": 17022.46,
    "status": "active",
    "realized": 0.0,
    "unrealized": 0,
@@ -44,8 +44,8 @@
   {
    "name": "ladder_arb",
    "description": "Monotonicity violations in threshold ladders (P(>a) must be >= P(>b) for a<b).",
-   "weight": 0.1911,
-   "sleeve": 18012.14,
+   "weight": 0.1446,
+   "sleeve": 13629.28,
    "status": "active",
    "realized": 0.0,
    "unrealized": -25.15,
@@ -65,8 +65,8 @@
   {
    "name": "longshot_fade",
    "description": "Fade overpriced longshots (buy NO) / buy underpriced favorites, net of fees.",
-   "weight": 0.0934,
-   "sleeve": 8803.42,
+   "weight": 0.0757,
+   "sleeve": 7135.11,
    "status": "active",
    "realized": -1372.72,
    "unrealized": -139.37,
@@ -80,7 +80,7 @@
    "exposure": 5421.48,
    "params": {
     "min_edge": 0.015,
-    "beta": 1.05,
+    "beta": 1.0,
     "p_max": 0.2,
     "max_days": 60
    },
@@ -89,8 +89,8 @@
   {
    "name": "expiry_convergence",
    "description": "Buy near-certain favorites shortly before expiry (time-decay convergence to $1).",
-   "weight": 0.2294,
-   "sleeve": 21622.1,
+   "weight": 0.2893,
+   "sleeve": 27267.98,
    "status": "active",
    "realized": -338.6,
    "unrealized": 0,
@@ -104,7 +104,7 @@
    "exposure": 0,
    "params": {
     "min_edge": 0.0144,
-    "beta": 1.019,
+    "beta": 1.009,
     "p_min": 0.85,
     "max_hours": 48
    },
@@ -113,8 +113,8 @@
   {
    "name": "momentum",
    "description": "Momentum: follow large moves between snapshots.",
-   "weight": 0.0704,
-   "sleeve": 6635.55,
+   "weight": 0.0495,
+   "sleeve": 4665.62,
    "status": "active",
    "realized": -1863.81,
    "unrealized": 0,
@@ -136,8 +136,8 @@
   {
    "name": "mean_reversion",
    "description": "Mean reversion: fade large moves between snapshots.",
-   "weight": 0.1438,
-   "sleeve": 13553.87,
+   "weight": 0.1114,
+   "sleeve": 10500.01,
    "status": "active",
    "realized": -373.98,
    "unrealized": 0,
@@ -150,8 +150,8 @@
    "open_positions": 0,
    "exposure": 0,
    "params": {
-    "kappa": -0.136,
-    "min_edge": 0.027,
+    "kappa": -0.08,
+    "min_edge": 0.0324,
     "hold": 4
    },
    "note": null
@@ -159,8 +159,8 @@
   {
    "name": "market_making",
    "description": "Passive two-sided quoting on wide spreads with conservative fill model.",
-   "weight": 0.0755,
-   "sleeve": 7116.25,
+   "weight": 0.0888,
+   "sleeve": 8369.85,
    "status": "active",
    "realized": -224.8,
    "unrealized": 13.55,
@@ -196,9 +196,9 @@
    "open_positions": 0,
    "exposure": 0,
    "params": {
-    "sigma_scale": 1.1,
+    "sigma_scale": 1.21,
     "min_edge": 0.06,
-    "model_weight": 0.3
+    "model_weight": 0.25
    },
    "note": "0 city-days evaluated, 0 trades"
   }
@@ -278,13 +278,13 @@
   }
  },
  "calibration": {
-  "alpha": -0.2303,
-  "beta_long": 1.0498,
-  "n_long": 124,
-  "alpha_short": 0.0134,
-  "beta_short": 1.0194,
-  "n_short": 4040,
-  "ts": 1795380611,
+  "alpha": -0.0593,
+  "beta_long": 0.9535,
+  "n_long": 324,
+  "alpha_short": 0.0191,
+  "beta_short": 1.0092,
+  "n_short": 7548,
+  "ts": 1795989420,
   "samples": 7872
  },
  "cash_apy_assumption": 0.035,
