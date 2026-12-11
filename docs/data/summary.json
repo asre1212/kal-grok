@@ -1,22 +1,22 @@
 {
  "paper_trading": true,
- "updated": 1796821411,
- "last_run": 1796821392,
- "runs": 35,
+ "updated": 1797006682,
+ "last_run": 1797006659,
+ "runs": 36,
  "start_bankroll": 100000.0,
- "equity": 94436.79,
- "cash": 88305.04,
- "positions_value": 6131.76,
- "liquidation_equity": 94329.74,
- "realized": -5522.72,
- "unrealized": -251.58,
+ "equity": 94386.14,
+ "cash": 89547.45,
+ "positions_value": 4838.69,
+ "liquidation_equity": 94321.91,
+ "realized": -5290.16,
+ "unrealized": -553.21,
  "fees": 482.65,
- "interest": 211.1,
- "total_pnl": -5563.21,
- "return_pct": -5.563,
+ "interest": 229.51,
+ "total_pnl": -5613.86,
+ "return_pct": -5.614,
  "peak": 100000.0,
- "drawdown_pct": 5.563,
- "open_positions": 25,
+ "drawdown_pct": 5.614,
+ "open_positions": 23,
  "resting_orders": 1,
  "reserve_weight": 0.05,
  "strategies": [
@@ -24,7 +24,7 @@
    "name": "event_arb",
    "description": "Mutually-exclusive outcome sets: NO baskets when YES bids sum > $1, YES baskets when exhaustive asks sum < $1.",
    "weight": 0.2004,
-   "sleeve": 18925.13,
+   "sleeve": 18914.98,
    "status": "active",
    "realized": 0.0,
    "unrealized": 0,
@@ -45,11 +45,11 @@
    "name": "ladder_arb",
    "description": "Monotonicity violations in threshold ladders (P(>a) must be >= P(>b) for a<b).",
    "weight": 0.0848,
-   "sleeve": 8008.24,
+   "sleeve": 8003.94,
    "status": "active",
    "realized": 0.0,
-   "unrealized": -710.44,
-   "total": -710.44,
+   "unrealized": -933.88,
+   "total": -933.88,
    "fees": 34.88,
    "trades": 40,
    "wins": 0,
@@ -60,24 +60,24 @@
    "params": {
     "min_profit": 0.01
    },
-   "note": "1 ladder violations"
+   "note": "0 ladder violations"
   },
   {
    "name": "longshot_fade",
    "description": "Fade overpriced longshots (buy NO) / buy underpriced favorites, net of fees.",
    "weight": 0.0925,
-   "sleeve": 8735.4,
+   "sleeve": 8730.72,
    "status": "active",
-   "realized": -1253.76,
-   "unrealized": 423.2,
-   "total": -830.56,
+   "realized": -1021.2,
+   "unrealized": 337.67,
+   "total": -683.53,
    "fees": 0.16,
    "trades": 34,
-   "wins": 4,
+   "wins": 6,
    "losses": 5,
-   "hit_rate": 0.444,
-   "open_positions": 17,
-   "exposure": 4876.44,
+   "hit_rate": 0.545,
+   "open_positions": 15,
+   "exposure": 3885.0,
    "params": {
     "min_edge": 0.015,
     "beta": 1.0,
@@ -90,7 +90,7 @@
    "name": "expiry_convergence",
    "description": "Buy near-certain favorites shortly before expiry (time-decay convergence to $1).",
    "weight": 0.3,
-   "sleeve": 28331.04,
+   "sleeve": 28315.84,
    "status": "active",
    "realized": -338.6,
    "unrealized": 0,
@@ -114,7 +114,7 @@
    "name": "momentum",
    "description": "Momentum: follow large moves between snapshots.",
    "weight": 0.058,
-   "sleeve": 5477.33,
+   "sleeve": 5474.4,
    "status": "active",
    "realized": -1863.81,
    "unrealized": 0,
@@ -137,7 +137,7 @@
    "name": "mean_reversion",
    "description": "Mean reversion: fade large moves between snapshots.",
    "weight": 0.114,
-   "sleeve": 10765.79,
+   "sleeve": 10760.02,
    "status": "active",
    "realized": -373.98,
    "unrealized": 0,
@@ -160,11 +160,11 @@
    "name": "market_making",
    "description": "Passive two-sided quoting on wide spreads with conservative fill model.",
    "weight": 0.0903,
-   "sleeve": 8527.64,
+   "sleeve": 8523.07,
    "status": "active",
    "realized": -147.05,
-   "unrealized": 35.66,
-   "total": -111.4,
+   "unrealized": 43.01,
+   "total": -104.05,
    "fees": 0.82,
    "trades": 30,
    "wins": 10,
@@ -183,7 +183,7 @@
    "name": "weather_nws",
    "description": "Daily high-temperature buckets priced from the free NWS forecast (Normal error model).",
    "weight": 0.01,
-   "sleeve": 944.37,
+   "sleeve": 943.86,
    "status": "probation",
    "realized": -1545.52,
    "unrealized": 0,
@@ -200,80 +200,80 @@
     "min_edge": 0.06,
     "model_weight": 0.2
    },
-   "note": "0 city-days evaluated, 0 trades"
+   "note": "24 city-days evaluated, 0 trades"
   }
  ],
  "last_cycle": {
-  "ts": 1796821392,
-  "events_scanned": 17586,
-  "markets_scanned": 143213,
-  "universe": 23224,
-  "orderbooks": 20,
-  "api_calls": 116,
-  "settled": 0,
-  "calibration_added": 344,
-  "new_trades": 1,
+  "ts": 1797006659,
+  "events_scanned": 18556,
+  "markets_scanned": 162587,
+  "universe": 24032,
+  "orderbooks": 27,
+  "api_calls": 128,
+  "settled": 2,
+  "calibration_added": 365,
+  "new_trades": 0,
   "log": [
-   "ladder_arb: BASKET x22 LAD:KXSTARSHIPSPACE-26-6.0/KXSTARSHIPSPACE-26-5.0 cost=8.54 locked profit=13.46 ladder pair edge 0.61",
-   "POP gate (min 0.65): 121 candidates, 1 passed, 1 opened, 120 skipped {'low_ev': 120}; MM quotes skipped 43/44"
+   "POP gate (min 0.65): 196 candidates, 0 passed, 0 opened, 196 skipped {'low_ev': 185, 'low_pop': 11}; MM quotes skipped 43/44"
   ],
   "notes": {
    "event_arb": "0 candidate baskets",
-   "ladder_arb": "1 ladder violations",
+   "ladder_arb": "0 ladder violations",
    "market_making": "quoting 23 markets",
-   "weather_nws": "0 city-days evaluated, 0 trades"
+   "weather_nws": "24 city-days evaluated, 0 trades"
   },
   "selection": {
    "min_pop": 0.65,
-   "seen": 121,
-   "passed": 1,
-   "taken": 1,
-   "skipped": 120,
+   "seen": 196,
+   "passed": 0,
+   "taken": 0,
+   "skipped": 196,
    "rejected": {
-    "low_ev": 120
+    "low_ev": 185,
+    "low_pop": 11
    },
    "quotes_seen": 44,
    "quotes_skipped": 43,
-   "avg_pop_taken": 0.99
+   "avg_pop_taken": null
   },
   "pop_books": {
    "pop|all": {
-    "new": 1,
-    "seen": 114,
+    "new": 22,
+    "seen": 194,
     "skipped": 0,
     "exits": 0,
-    "equity": 82556.69
+    "equity": 81996.28
    },
    "pop|60": {
-    "new": 1,
-    "seen": 124,
-    "skipped": 123,
+    "new": 0,
+    "seen": 197,
+    "skipped": 197,
     "exits": 0,
-    "equity": 95381.34
+    "equity": 95171.96
    },
    "pop|70": {
-    "new": 1,
-    "seen": 124,
-    "skipped": 123,
+    "new": 0,
+    "seen": 197,
+    "skipped": 197,
     "exits": 0,
-    "equity": 98508.12
+    "equity": 98299.38
    },
    "pop|80": {
-    "new": 1,
-    "seen": 124,
-    "skipped": 123,
+    "new": 0,
+    "seen": 197,
+    "skipped": 197,
     "exits": 0,
-    "equity": 99042.43
+    "equity": 98833.81
    }
   },
-  "drawdown": 0.0556,
+  "drawdown": 0.0561,
   "halted": false,
-  "seconds": 18.4,
+  "seconds": 23.0,
   "variants": {
    "books": 24,
-   "new_trades": 388,
-   "exits": 43,
-   "settled": 63
+   "new_trades": 584,
+   "exits": 46,
+   "settled": 304
   }
  },
  "calibration": {
@@ -284,15 +284,15 @@
   "beta_short": 1.0237,
   "n_short": 9682,
   "ts": 1796594677,
-  "samples": 11650
+  "samples": 12015
  },
  "cash_apy_assumption": 0.035,
- "gross_pnl": -5080.56,
+ "gross_pnl": -5131.21,
  "orders": {
-  "posted": 464,
-  "posted_qty": 431471,
+  "posted": 465,
+  "posted_qty": 431571,
   "filled_qty": 59641,
-  "cancelled_qty": 375930,
+  "cancelled_qty": 376030,
   "maker_fills": 85,
   "taker_fills": 59,
   "maker_fees": 0.98,
