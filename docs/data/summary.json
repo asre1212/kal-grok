@@ -1,6 +1,6 @@
 {
  "paper_trading": true,
- "updated": 1797070921,
+ "updated": 1797225664,
  "last_run": 1797070894,
  "runs": 37,
  "start_bankroll": 100000.0,
@@ -23,8 +23,8 @@
   {
    "name": "event_arb",
    "description": "Mutually-exclusive outcome sets: NO baskets when YES bids sum > $1, YES baskets when exhaustive asks sum < $1.",
-   "weight": 0.2004,
-   "sleeve": 18907.42,
+   "weight": 0.1879,
+   "sleeve": 17728.06,
    "status": "active",
    "realized": 0.0,
    "unrealized": 0,
@@ -44,8 +44,8 @@
   {
    "name": "ladder_arb",
    "description": "Monotonicity violations in threshold ladders (P(>a) must be >= P(>b) for a<b).",
-   "weight": 0.0848,
-   "sleeve": 8000.74,
+   "weight": 0.0956,
+   "sleeve": 9019.71,
    "status": "active",
    "realized": 0.0,
    "unrealized": -923.57,
@@ -65,8 +65,8 @@
   {
    "name": "longshot_fade",
    "description": "Fade overpriced longshots (buy NO) / buy underpriced favorites, net of fees.",
-   "weight": 0.0925,
-   "sleeve": 8727.23,
+   "weight": 0.1351,
+   "sleeve": 12746.47,
    "status": "active",
    "realized": -1021.2,
    "unrealized": 283.6,
@@ -89,8 +89,8 @@
   {
    "name": "expiry_convergence",
    "description": "Buy near-certain favorites shortly before expiry (time-decay convergence to $1).",
-   "weight": 0.3,
-   "sleeve": 28304.51,
+   "weight": 0.2844,
+   "sleeve": 26832.68,
    "status": "active",
    "realized": -338.6,
    "unrealized": 0,
@@ -104,7 +104,7 @@
    "exposure": 0,
    "params": {
     "min_edge": 0.0144,
-    "beta": 1.024,
+    "beta": 1.035,
     "p_min": 0.85,
     "max_hours": 48
    },
@@ -113,8 +113,8 @@
   {
    "name": "momentum",
    "description": "Momentum: follow large moves between snapshots.",
-   "weight": 0.058,
-   "sleeve": 5472.21,
+   "weight": 0.0426,
+   "sleeve": 4019.24,
    "status": "active",
    "realized": -1863.81,
    "unrealized": 0,
@@ -136,8 +136,8 @@
   {
    "name": "mean_reversion",
    "description": "Mean reversion: fade large moves between snapshots.",
-   "weight": 0.114,
-   "sleeve": 10755.72,
+   "weight": 0.1011,
+   "sleeve": 9538.62,
    "status": "active",
    "realized": -373.98,
    "unrealized": 0,
@@ -159,8 +159,8 @@
   {
    "name": "market_making",
    "description": "Passive two-sided quoting on wide spreads with conservative fill model.",
-   "weight": 0.0903,
-   "sleeve": 8519.66,
+   "weight": 0.0933,
+   "sleeve": 8802.7,
    "status": "active",
    "realized": -147.05,
    "unrealized": 42.62,
@@ -196,9 +196,9 @@
    "open_positions": 0,
    "exposure": 0,
    "params": {
-    "sigma_scale": 1.331,
+    "sigma_scale": 1.464,
     "min_edge": 0.06,
-    "model_weight": 0.2
+    "model_weight": 0.15
    },
    "note": "0 city-days evaluated, 0 trades"
   }
@@ -276,13 +276,13 @@
   }
  },
  "calibration": {
-  "alpha": -0.1756,
-  "beta_long": 0.9084,
-  "n_long": 555,
-  "alpha_short": 0.006,
-  "beta_short": 1.0237,
-  "n_short": 9682,
-  "ts": 1796594677,
+  "alpha": -0.2352,
+  "beta_long": 0.9215,
+  "n_long": 708,
+  "alpha_short": -0.0025,
+  "beta_short": 1.035,
+  "n_short": 11565,
+  "ts": 1797225663,
   "samples": 12273
  },
  "cash_apy_assumption": 0.035,
